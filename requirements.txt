@@ -1,0 +1,14 @@
+streamlit
+fastmcp
+crewai==0.193.2
+autogen==0.9.10
+langchain-google-genai
+python-dotenv 
+requests
+litellm==1.74.9
+google-generativeai
+langchain==0.1.0
+sentence-transformers>=2.2.2
+transformers>=4.35.0
+torch>=2.0.0
+Pillow
