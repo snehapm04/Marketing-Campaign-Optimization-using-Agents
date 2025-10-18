@@ -232,9 +232,6 @@ The system generates:
 4. Push to the branch
 5. Create a Pull Request
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Acknowledgments
 
@@ -242,4 +239,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [AutoGen](https://github.com/microsoft/autogen) for conversational AI agents
 - [FastMCP](https://github.com/modelcontextprotocol/fastmcp) for the MCP server implementation
 - [Stability AI](https://stability.ai/) for image generation capabilities
+
 - [Google Gemini](https://ai.google.dev/) for language model capabilities
